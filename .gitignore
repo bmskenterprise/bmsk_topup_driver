@@ -1,0 +1,61 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+
+# Build outputs
+build/
+**/doc/api/
+coverage/
+gen/
+
+# iOS
+ios/Flutter/.last_build_id
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Android
+android/.gradle/
+android/app/build/
+*.keystore
+*.jks
+*.gradle
+local.properties
+
+# Web
+web/.dart_tool/
+web/.flutter-plugins
+
+# Windows
+windows/Flutter/generated_plugin_registrant.*
+windows/flutter/ephemeral/
+
+# macOS
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/ephemeral/
+
+# Linux
+linux/flutter/generated_plugin_registrant.*
+linux/flutter/ephemeral/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.iml
+
+# Logs & temp
+*.log
+*.lock
+*.tmp
+*.swp
+*.DS_Store
+
+# Dependency lock (keep in apps, ignore in packages)
+# Uncomment below if this is a PACKAGE (not an app)
+# pubspec.lock
